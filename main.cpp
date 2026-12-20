@@ -110,7 +110,6 @@ int main(int argc, char *argv[])
     QGuiApplication app(argc, argv);
 
     // QGuiApplication初期化
-    // 今回はXML解析のみ行うのでload()は呼び出さない
     QQmlApplicationEngine engine;
     const QUrl url(QStringLiteral("qrc:/Qt_QXmlStreamReader_Sample/main.qml"));
     QObject::connect(
@@ -122,7 +121,7 @@ int main(int argc, char *argv[])
                 QCoreApplication::exit(-1);
         },
         Qt::QueuedConnection);
-    // engine.load(url);
+    engine.load(url);
 
     // XMLファイルの読み込み
     QFile file("books.xml");

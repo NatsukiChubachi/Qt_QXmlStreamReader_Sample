@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1001">
+        <title>Qtプログラミング入門</title>
+        <author>山田太郎</author>
+        <price currency="JPY">3200</price>
+    </book>
+    <book id="1002">
+        <title>C++プログラミング基礎</title>
+        <author>佐藤花子</author>
+        <price currency="JPY">2800</price>
+    </book>
+    <book id="1003">
+        <title>ソフトウェア設計入門</title>
+        <author>鈴木一郎</author>
+        <price currency="JPY">3500</price>
+    </book>
+</library>
+
